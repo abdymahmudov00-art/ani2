@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at center, #000010, #000);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-image: url("https://scx2.b-cdn.net/gfx/news/hires/2019/galaxy.jpg");
+  background-size: cover;
+}
+
+.solar-system {
+  position: relative;
+  width: 1000px;
+  height: 1000px;
+}
+
+/* ☀️ Солнце */
+.sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #ffdd00, #ff9900);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 60px 25px #ffb300;
+}
+
+.mercury-orbit,
+.venus-orbit,
+.earth-orbit,
+.jupiter-orbit,
+.saturn-orbit,
+.uranus-orbit,
+.neptune-orbit,
+.marse-orbit,
+.pluton-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 3px solid rgb(255, 255, 255);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: rotate linear infinite;
+}
+
+.mercury-orbit {
+  width: 250px;
+  height: 250px;
+  animation-duration: 6s;
+}
+
+.venus-orbit {
+  width: 350px;
+  height: 350px;
+  animation-duration: 8s;
+}
+
+.earth-orbit {
+  width: 450px;
+  height: 450px;
+  animation-duration: 10s;
+}
+
+.marse-orbit {
+  width: 550px;
+  height: 550px;
+  animation-duration: 12s;
+}
+
+.jupiter-orbit {
+  width: 720px;
+  height: 720px;
+  animation-duration: 14s;
+}
+
+.saturn-orbit {
+  width: 850px;
+  height: 850px;
+  animation-duration: 16s;
+}
+
+.uranus-orbit {
+  width: 950px;
+  height: 950px;
+  animation-duration: 18s;
+}
+
+.neptune-orbit {
+  width: 1050px;
+  height: 1050px;
+  animation-duration: 20s;
+}
+
+.pluton-orbit {
+  width: 1150px;
+  height: 1150px;
+  animation-duration: 22s;
+}
+
+/* Цвета планет */
+.mercury {
+  width: 25px;
+  height: 25px;
+  background: #a38f78;
+  box-shadow: 0 0 8px 2px #a38f78;
+  border-radius: 50%;
+  margin-top: 50px;
+}
+
+.venus {
+  width: 25px;
+  height: 25px;
+  background: #d8d0c6;
+  box-shadow: 0 0 8px 2px #d8d0c6;
+  border-radius: 50%;
+  margin-top: 100px;
+}
+
+.earth {
+  width: 40px;
+  height: 40px;
+  background: #1ba000;
+  box-shadow: 0 0 8px 2px #1ba000;
+  border-radius: 50%;
+  margin-top: 110px;
+}
+
+.marse {
+  width: 45px;
+  height: 45px;
+  background: #c1440e;
+  box-shadow: 0 0 6px 2px #c1440e;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.jupiter {
+  width: 80px;
+  height: 80px;
+  background: #ffb834;
+  box-shadow: 0 0 8px 2px #ffb834;
+  border-radius: 50%;
+  margin-top: 160px;
+}
+
+.colse {
+  width: 80px;
+  height: 80px;
+
+  border-radius: 50%;
+  margin-top: 210px;
+  padding: 10px;
+  border: solid 3px rgb(196, 196, 196);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.saturn {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #ffc36a;
+  box-shadow: 0 0 8px 2px #ffa229;
+}
+
+.uranus {
+  width: 40px;
+  height: 40px;
+  background: #00ffff;
+  box-shadow: 0 0 8px 2px #00ffff;
+  border-radius: 50%;
+  margin-top: 300px;
+}
+
+.neptune {
+  width: 40px;
+  height: 40px;
+  background: #8400ff;
+  box-shadow: 0 0 8px 2px #8400ff;
+  border-radius: 50%;
+  margin-top: 350px;
+}
+
+.pluton {
+  width: 40px;
+  height: 40px;
+  background: #e0d9cb;
+  box-shadow: 0 0 8px 2px #e0d9cb;
+  border-radius: 50%;
+  margin-top: 400px;
+}
+
+@keyframes rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
